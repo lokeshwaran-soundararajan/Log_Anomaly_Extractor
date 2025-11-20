@@ -1,8 +1,8 @@
-# \# 📘 Log Anomaly Extractor — Rule-Based Security Log Analysis
+## 📘 Log Anomaly Extractor — Rule-Based Security Log Analysis
 
 # 
 
-# \### 🔍 Detecting Suspicious Activity in Linux Authentication Logs
+#### 🔍 Detecting Suspicious Activity in Linux Authentication Logs
 
 # 
 
@@ -14,7 +14,7 @@
 
 # 
 
-# \## 📂 Dataset
+### 📂 Dataset
 
 # 
 
@@ -50,7 +50,7 @@
 
 # 
 
-# \## 🎯 Project Goal
+### 🎯 Project Goal
 
 # 
 
@@ -74,7 +74,7 @@
 
 # 
 
-# \## 🧠 How It Works
+### 🧠 How It Works
 
 # 
 
